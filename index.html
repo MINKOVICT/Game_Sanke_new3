@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+        <meta name="theme-color" content="#667eea">
+        <title>🐍 Serpent Evolution</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="game-wrapper">
+            <div class="header">
+                <h1>🐍 Serpent Evolution</h1>
+                <div class="score-display">
+                    <div class="score-item">
+                        <span class="label">Score</span>
+                        <span id="currentScore">0</span>
+                    </div>
+                    <div class="score-item best">
+                        <span class="label">Record</span>
+                        <span id="bestScore">0</span>
+                    </div>
+                </div>
+                <div class="evolution-badge" id="evolutionBadge">
+                    <span>🎉 ÉVOLUTION!</span>
+                </div>
+            </div>
+            
+            <div class="canvas-container">
+                <canvas id="gameCanvas"></canvas>
+            </div>
+            
+            <div class="controls-container">
+                <div class="d-pad">
+                    <button class="btn-direction btn-up" id="btnUp">
+                        <span>▲</span>
+                    </button>
+                    <div class="middle-row">
+                        <button class="btn-direction btn-left" id="btnLeft">
+                            <span>◄</span>
+                        </button>
+                        <div class="center-circle"></div>
+                        <button class="btn-direction btn-right" id="btnRight">
+                            <span>►</span>
+                        </button>
+                    </div>
+                    <button class="btn-direction btn-down" id="btnDown">
+                        <span>▼</span>
+                    </button>
+                </div>
+                
+                <button class="btn-restart" id="btnRestart">
+                    <span>🔄</span>
+                    <span>Rejouer</span>
+                </button>
+            </div>
+            
+            <div class="instructions">
+                <p class="desktop-only"><strong>PC:</strong> Utilisez les flèches du clavier | <strong>Espace:</strong> Rejouer</p>
+                <p class="mobile-only"><strong>Touchez</strong> les boutons directionnels pour jouer</p>
+            </div>
+        </div>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
